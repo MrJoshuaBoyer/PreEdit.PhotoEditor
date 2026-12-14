@@ -9,7 +9,7 @@
 | 00-08 | [Repository exclusions](../.gitignore) and [verification procedure](testing.md). |
 | 00-09 | [Initial traceability register](traceability.md). Its results remain subject to the approval and verification of the baseline. |
 | 00-10 | [Testing and verification conventions](testing.md). |
-| 00-11 | [Isolated, reproducible synthetic JPEG dataset](testing.md). A representative authorized CR2/JPEG pair is still needed for Phase 01. |
+| 00-11 | The [isolated synthetic JPEG dataset](testing.md) satisfies the Phase 00 dataset requirement. See the testing notes for the two camera-specific checks to schedule as authorized samples become available. |
 | 00-12 | [Defect and requirements-change procedures](development.md). |
 
 Record product-owner approval of the PRD and Plan by version and link to the approval evidence before closing the Phase 00 gate.

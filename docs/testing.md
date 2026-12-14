@@ -12,7 +12,16 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\New-Phas
 
 The dataset contains `pattern.jpg`, its byte-identical copy `pattern-copy.jpg`, and a visually distinct `alternate.jpg`. The generator verifies that the three JPEG files can be decoded, that the duplicate hashes match, and that the alternate file has a different hash. The inputs are geometric patterns generated locally from repository code, with no third-party images or private metadata.
 
-This dataset supports JPEG discovery and duplicate smoke checks. A representative authorized Canon EOS Rebel T7 CR2 and its matching JPEG are still needed for Phase 01 decoding and pairing validation. Keep authorized samples outside tracked paths and document their provenance and usage permission without identifying subjects.
+This dataset supports JPEG discovery and duplicate smoke checks and satisfies the Phase 00 dataset requirement.
+
+## Phase 01 work while camera samples are unavailable
+
+Once the Phase 00 gate is closed, proceed with independent feasibility work, including JPEG decoding, duplicate detection, dependency evaluation, and pairing prototypes with synthetic fixtures. Track these camera-specific checks separately:
+
+- Record Canon EOS Rebel T7 RAW decoding as pending until an authorized representative CR2 is available. This check can use a standalone CR2.
+- Record real-camera pairing validation as pending until an authorized CR2 and JPEG from the same shutter press are available. Keep any dependent conclusions provisional until the relevant check passes.
+
+Authorized samples may come from any permitted source. Keep them outside tracked paths and document their provenance and usage permission without identifying subjects.
 
 ## Verification conventions
 

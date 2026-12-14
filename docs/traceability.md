@@ -12,7 +12,7 @@
 | NFR-051 | 00–01 · [Dependency review criteria](development.md) | Review documented criteria now and use feasibility evidence to assess candidates in Phase 01 | Candidate evaluation pending |
 | NFR-052 | 00 onward · [Windows setup](../README.md) | Run documented fixture command now and verify app setup and execution when available | App setup and execution pending |
 | NFR-056 | 00 · [Exclusions](../.gitignore) and [staged review](development.md) | Run ignore checks and inspect staged and committed paths | Phase 00 foundation |
-| §15.4 | 00 · [Development data policy](testing.md) | Verify synthetic provenance and isolated storage | Synthetic JPEG dataset provided. Authorized representative CR2 pair pending |
+| §15.4 | 00 · [Development data policy](testing.md) | Verify synthetic provenance and isolated storage | Synthetic dataset verified for Phase 00. Camera-specific validation is tracked in Phase 01 |
 | §21 | 01 · [Feasibility and architecture](plan.md) | Review Phase 01 evidence and architecture decisions | Deferred by plan |
 | §22 | 00 onward · [Branch, review, and change procedures](development.md) | Compare the PR scope and evidence with the plan | Phase 00 foundation |
 | §23 | 00 onward · This register | Review entries against PRD IDs, plan milestones, and verification evidence | Initial register established |

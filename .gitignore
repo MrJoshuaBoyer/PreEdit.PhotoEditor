@@ -1,0 +1,42 @@
+# Local handoffs, test datasets, and working copies of photographs
+/.local/
+*.jpg
+*.jpeg
+*.jpe
+*.cr2
+*.cr3
+*.dng
+*.raw
+*.png
+*.tif
+*.tiff
+*.heic
+*.xmp
+
+# Credentials and local configuration
+.env
+.env.*
+.aws/
+.ssh/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Caches, build outputs, and local editor state
+.cache/
+.vs/
+bin/
+obj/
+build/
+dist/
+artifacts/
+TestResults/
+coverage/
+*.user
+*.suo
+*.log
+Thumbs.db
+Desktop.ini

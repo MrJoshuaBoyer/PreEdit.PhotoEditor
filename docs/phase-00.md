@@ -2,17 +2,17 @@
 
 | Tasks | Evidence or remaining work |
 |---|---|
-| 00-01 | [PRD v1.0.0](prd.md) was reviewed as the requirements baseline. Its stated status is Initial Draft. Product-owner approval evidence is pending. |
-| 00-02 | [Plan v1.0.0](plan.md) was reviewed for Phase 00 tasks and dependencies. Its stated status is Pending Product Owner Approval. Record approval after the PRD is approved. |
+| 00-01 | The product owner confirmed that [PRD v1.0.0](prd.md) was cleared before Phase 00. It is the approved requirements baseline. |
+| 00-02 | The product owner confirmed that [Plan v1.0.0](plan.md) was cleared before Phase 00. It is the approved implementation baseline. |
 | 00-03, 00-05–00-07 | [Windows setup](../README.md), [workflow](development.md), and repository documents. Check the feature branch and origin when verifying the PR. |
 | 00-04 | [Windows and hardware inventory](environment.md). |
 | 00-08 | [Repository exclusions](../.gitignore) and [verification procedure](testing.md). |
-| 00-09 | [Initial traceability register](traceability.md). Its results remain subject to the approval and verification of the baseline. |
+| 00-09 | [Initial traceability register](traceability.md) aligned to the approved baseline. |
 | 00-10 | [Testing and verification conventions](testing.md). |
 | 00-11 | The [isolated synthetic JPEG dataset](testing.md) satisfies the Phase 00 dataset requirement. See the testing notes for the two camera-specific checks to schedule as authorized samples become available. |
 | 00-12 | [Defect and requirements-change procedures](development.md). |
 
-Record product-owner approval of the PRD and Plan by version and link to the approval evidence before closing the Phase 00 gate.
+Approval evidence is the product owner's confirmation in the Phase 00 handoff conversation that both supplied documents had been cleared before this step. The source documents retain their original status labels. This record captures their confirmed approval for Phase 00.
 
 ## Initial verification
 
